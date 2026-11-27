@@ -65,7 +65,7 @@ cd ExamCropper
 Install dependencies:
 
 ```bash
-pip install pymupdf opencv-python numpy customtkinter
+pip install pymupdf opencv-python numpy customtkinter regex
 ```
 
 ## Usage
